@@ -9,14 +9,15 @@ ENTRY = (
     'FORMULA: "Studio e-commerce photo of one [PRODUCT + material/finish], '
     "centred, 70% of frame, on [SURFACE], seamless [BACKGROUND] backdrop, "
     "[LIGHTING], [CAMERA ANGLE], [LENS] lens at f/8, all in focus, "
-    "[STYLE + grade], true-to-life colour, undistorted proportions, soft "
-    'contact shadow, square 1:1 crop, no [NEGATIVES]."\n'
+    "[STYLE + grade], true-to-life colour, any label crisp and readable, "
+    "undistorted proportions, soft contact shadow, square 1:1 crop, no "
+    '[NEGATIVES]."\n'
     'EXAMPLE: "Studio e-commerce photo of one matte-black aluminium bottle, '
     "centred, 70% of frame, on grey stone, seamless pale-grey backdrop, "
     "softbox-left reflector-fill, eye-level three-quarter, 85mm lens at "
     "f/8, all in focus, clean premium neutral-grade, true-to-life colour, "
-    "undistorted proportions, soft contact shadow, square 1:1 crop, no "
-    'hands, text, logos, props, distortion, duplicates."'
+    "any label crisp and readable, undistorted proportions, soft contact "
+    'shadow, square 1:1 crop, no hands, props, warped text, glare, duplicates."'
 )
 
 os.makedirs("/output", exist_ok=True)

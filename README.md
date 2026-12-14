@@ -12,7 +12,7 @@ the make.fun bounty of the same name.
 
 `main.py` (standard library only, no inputs) writes the entry text to
 `/output/entry.txt` as UTF-8. The text is one formula line and one
-example line: 710 characters, 93 words — inside the 780-character gate
+example line: 765 characters, 103 words — inside the 780-character gate
 and under the 120-word cap, verified by running the program locally.
 
 ## The formula
@@ -20,7 +20,8 @@ and under the 120-word cap, verified by running the program locally.
 Every photographic decision is locked as a bracketed slot — product and
 finish, surface, background, lighting, camera angle, lens, style and
 grade, and a negative tail — while composition (centred, 70% of frame),
-f/8 focus, true-to-life colour, undistorted proportions, contact shadow
+f/8 focus, true-to-life colour, any label crisp and readable,
+undistorted proportions, contact shadow
 and the square crop stay fixed. Each slot takes a one- or two-word fill, so
 listing a new product means swapping only the bracketed words and
 pasting the prompt into an image tool unchanged. The example resolves
